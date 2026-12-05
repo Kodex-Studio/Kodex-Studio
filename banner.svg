@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="KODEX · Webs y sistemas que se mueven">
+  <defs>
+    <radialGradient id="brillo" cx="180" cy="150" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FB4903" stop-opacity=".45"/>
+      <stop offset=".45" stop-color="#FB4903" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#FB4903" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rejilla" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/>
+    </pattern>
+    <filter id="resplandor" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .pulso { animation: pulso 4s ease-in-out infinite; transform-origin: 180px 150px; }
+      @keyframes pulso { 0%,100% { opacity: .75; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }
+      .cursor { animation: parpadeo 1.1s steps(1) infinite; }
+      @keyframes parpadeo { 50% { opacity: 0; } }
+      .linea { stroke-dasharray: 420; stroke-dashoffset: 420; animation: trazo 2.4s cubic-bezier(.65,0,.35,1) .3s forwards; }
+      @keyframes trazo { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .pulso, .cursor { animation: none; } .linea { animation: none; stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="#0D0D10"/>
+  <rect width="1200" height="300" rx="18" fill="url(#rejilla)"/>
+  <circle class="pulso" cx="180" cy="150" r="260" fill="url(#brillo)"/>
+  <!-- logo K -->
+  <g transform="translate(110 80) scale(1)">
+    <rect x="22" y="14" width="18" height="112" rx="4" fill="#F2F3F7"/>
+    <polyline points="112,22 58,70 112,118" fill="none" stroke="#FB4903" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#resplandor)"/>
+  </g>
+  <text class="t" x="330" y="138" font-size="78" font-weight="800" letter-spacing="6" fill="#F2F3F7">KODEX</text>
+  <text class="t" x="333" y="186" font-size="26" font-weight="500" fill="#A9ABB5">Webs y sistemas que <tspan fill="#FB4903" font-weight="700">se mueven</tspan><tspan class="cursor" fill="#FB4903">_</tspan></text>
+  <line class="linea" x1="333" y1="222" x2="753" y2="222" stroke="#FB4903" stroke-width="3" stroke-linecap="round"/>
+  <text class="t" x="333" y="256" font-size="15" font-weight="600" letter-spacing="3" fill="#6E717C">DESARROLLO WEB · ANIMACIÓN 3D · SISTEMAS A MEDIDA</text>
+  <text class="t" x="1150" y="256" font-size="15" font-weight="600" letter-spacing="2" fill="#6E717C" text-anchor="end">&lt;/&gt; @kodex.programacion</text>
+</svg>
